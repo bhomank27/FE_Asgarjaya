@@ -1,0 +1,8 @@
+{
+  "name": "Asgar Jaya Organization Portal",
+  "description": "A lightweight, professional portal for Asgar Jaya organization featuring organizational structure, member statistics, and community forum.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

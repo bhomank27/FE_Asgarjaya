@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans text-asgar-carbon bg-white;
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-asgar-light;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-asgar-primary rounded;
+  }
+}
+
+@layer components {
+  /* Selection styles */
+  ::selection {
+    @apply bg-asgar-accent text-asgar-primary;
+  }
+}
